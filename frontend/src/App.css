@@ -1,0 +1,270 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f8fafc;
+  color: #172033;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 270px;
+  min-height: 100vh;
+  padding: 32px 24px;
+  background: #111827;
+  color: #c37c7c;
+}
+
+.sidebar h2 {
+  color: white;
+  font-size: 25px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 38px;
+}
+
+.sidebar button {
+  width: 100%;
+  padding: 13px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sidebar h3 {
+  margin-top: 38px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #9ca3af;
+}
+
+.sidebar p {
+  color: #9ca3af;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.chat {
+  flex: 1;
+  padding: 90px 40px;
+  text-align: center;
+}
+
+.chat h1 {
+  font-size: 38px;
+  font-weight: 700;
+  letter-spacing: -1.5px;
+  margin-bottom: 14px;
+}
+
+.chat > p {
+  font-size: 15px;
+  color: #64748b;
+  line-height: 1.6;
+}
+
+.chat-box {
+  max-width: 760px;
+  margin: 45px auto;
+  display: flex;
+  gap: 12px;
+}
+
+.chat-box textarea {
+  flex: 1;
+  height: 65px;
+  padding: 20px;
+  border: 1px solid #dbe1ea;
+  border-radius: 12px;
+  resize: none;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  background: white;
+}
+
+.chat-box textarea:focus {
+  border-color: #6366f1;
+}
+
+.chat-box button {
+  padding: 0 28px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.upload-button {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  background: #4f46e5;
+  color: white;
+  text-align: center;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.messages {
+  width: 90%;
+  max-width: 850px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: 55vh;
+  overflow-y: auto;
+}
+
+.message {
+  padding: 14px 18px;
+  border-radius: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.message.user {
+  align-self: flex-end;
+  background: #dbeafe;
+  max-width: 75%;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  background: #f1f5f9;
+  max-width: 85%;
+}
+
+.message p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.message small {
+  display: block;
+  margin-top: 8px;
+  color: #475569;
+}
+
+.chat-box button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.document-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #172b3d;
+  overflow: hidden;
+}
+
+.document-item p {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.delete-button {
+  flex: 0 0 65px;
+  width: 65px;
+  max-width: 65px;
+  padding: 8px 4px;
+  font-size: 12px;
+  border-radius: 6px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.markdown-answer {
+  text-align: left;
+  line-height: 1.7;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.markdown-answer p {
+  margin: 8px 0;
+}
+
+.markdown-answer h1,
+.markdown-answer h2,
+.markdown-answer h3 {
+  margin: 12px 0 8px;
+}
+
+.markdown-answer ul,
+.markdown-answer ol {
+  padding-left: 24px;
+}
+
+.markdown-answer strong {
+  font-weight: 700;
+}
+
+.markdown-answer {
+  line-height: 1.8;
+  font-size: 15px;
+  color: #222;
+  text-align: left;
+}
+
+.markdown-answer pre {
+  background: #1e293b;
+  color: #f8fafc;
+  padding: 14px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.markdown-answer code {
+  background: #eef2f7;
+  padding: 2px 5px;
+  border-radius: 4px;
+}
+
+.markdown-answer pre code {
+  background: transparent;
+  padding: 0;
+}
+
+.markdown-answer li {
+  margin-bottom: 6px;
+}

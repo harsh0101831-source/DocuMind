@@ -1,20 +1,14 @@
-import os
-from dotenv import load_dotenv
-from google import genai
+from app.rag.llm import generate_answer
 
-load_dotenv()
+context = """
+Smishing (SMS Phishing) is the mobile version of phishing.
+Attackers send text messages containing malicious links
+or fake websites to steal sensitive information.
+"""
 
-api_key = os.getenv("GEMINI_API_KEY")
-model = os.getenv("GEMINI_MODEL")
+question = "What is smishing and how does it work?"
 
-if not api_key:
-    raise ValueError("Gemini API key missing in .env")
+answer = generate_answer(question, context)
 
-client = genai.Client(api_key=api_key)
-
-response = client.models.generate_content(
-    model=model,
-    contents="Explain Retrieval Augmented Generation in two sentences."
-)
-
-print(response.text)
+print("Question:", question)
+print("\nDocuMind Answer:\n", answer)
